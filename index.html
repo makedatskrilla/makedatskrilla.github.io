@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casino Math and Data by WhyDuel: Open Datasets and Code</title>
+<meta name="description" content="Open casino math datasets, Python code and tables. House edge and RTP, blackjack strategy costs, video poker paytables, bankroll variance and provably fair dice. Every figure is sourced or calculated.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://makedatskrilla.github.io/">
+<meta property="og:title" content="Casino Math and Data by WhyDuel">
+<meta property="og:description" content="Open casino math datasets, Python code and tables. House edge and RTP, blackjack strategy costs, video poker paytables, bankroll variance and provably fair dice. Every figure is sourced or calculated.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://makedatskrilla.github.io/">
+<style>
+body{margin:0}
+body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{color:#1b1f24}
+body{background:#fff}
+main{max-width:760px}
+main{margin:0 auto}
+main{padding:24px 18px 48px}
+h1{font-size:2rem}
+h1{line-height:1.2}
+h2{font-size:1.3rem}
+h2{margin-top:2rem}
+a{color:#0b5cad}
+li{margin:0.6rem 0}
+.note{color:#4a5560}
+.note{font-size:0.95rem}
+footer{border-top:1px solid #d8dee4}
+footer{margin-top:2.5rem}
+footer{color:#4a5560}
+footer{font-size:0.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Casino math and data by WhyDuel</h1>
+<p>Open datasets, Python code and plain tables on how casino games really pay. Every figure on these pages has a named source or an exact calculation, and every project can be rebuilt from the code. Nothing here is betting advice.</p>
+
+<h2 id="github">Projects on GitHub Pages</h2>
+<p>Each project is a single page with the tables, the method and a link to the code and the CSV files.</p>
+<ul>
+      <li><a href="https://makedatskrilla.github.io/bankroll-variance-sessions/">Casino Variance and Bankroll: What 100 to 5,000 Bets Look Like</a>. Exact session results and risk of ruin for blackjack, roulette, Jacks or Better and dice. Shows the chance of being ahead after 100, 1,000 and 5,000 bets and how often a bankroll of 20 to 200 units goes broke.</li>
+      <li><a href="https://makedatskrilla.github.io/blackjack-strategy-cost/">Blackjack Basic Strategy Charts and What Each Mistake Costs</a>. Computed basic strategy charts for a dealer who stands on soft 17, with the expected cost of 30 common mistakes in percent of your bet.</li>
+      <li><a href="https://makedatskrilla.github.io/house-edge-index/">House Edge Index: RTP and odds tables for casino games</a>. A sourced index of house edge and RTP figures for roulette, blackjack, video poker, crypto originals and slots.</li>
+      <li><a href="https://makedatskrilla.github.io/provably-fair-dice/">Provably Fair Dice: How to Verify a Roll</a>. How a dice roll is built from a server seed, client seed and nonce, with a short Python verifier that reproduces 6,700 of 6,700 recorded rolls.</li>
+      <li><a href="https://makedatskrilla.github.io/video-poker-paytables/">Jacks or Better 9/6 vs 8/5: Video Poker Paytables and Hold Chart</a>. Exact returns for the 9/6 and 8/5 paytables, hand frequencies, a ranked hold chart and the cost of 21 common hold mistakes.</li>
+</ul>
+
+<h2 id="kaggle-datasets">Datasets on Kaggle</h2>
+<p>The same tables as downloadable CSV files. Browse everything on the <a href="https://www.kaggle.com/makedatskrilla">Kaggle profile</a>.</p>
+<ul>
+      <li><a href="https://www.kaggle.com/datasets/makedatskrilla/house-edge-and-rtp-by-casino-game">House Edge and RTP by Casino Game</a>. House edge, RTP and sources for common casino and crypto games.</li>
+      <li><a href="https://www.kaggle.com/datasets/makedatskrilla/casino-session-variance-and-risk-of-ruin">Casino Session Variance and Risk of Ruin</a>. Exact session odds and bankroll bust rates for six common casino bets.</li>
+      <li><a href="https://www.kaggle.com/datasets/makedatskrilla/blackjack-basic-strategy-and-mistake-costs">Blackjack Basic Strategy and Mistake Costs</a>. Strategy charts, option EVs and the cost of 30 common mistakes.</li>
+      <li><a href="https://www.kaggle.com/datasets/makedatskrilla/provably-fair-dice-6700-verified-rolls">Provably Fair Dice: 6,700 Verified Rolls</a>. Real dice bets with revealed seeds, every roll recomputed with SHA-256 and HMAC.</li>
+      <li><a href="https://www.kaggle.com/datasets/makedatskrilla/video-poker-paytables-and-hold-strategy">Video Poker Paytables and Hold Strategy</a>. Exact 9/6 and 8/5 Jacks or Better returns, hand odds and hold mistake costs.</li>
+</ul>
+
+<h2 id="kaggle-notebooks">Notebooks on Kaggle</h2>
+<p>Python notebooks that turn the datasets into charts.</p>
+<ul>
+      <li><a href="https://www.kaggle.com/code/makedatskrilla/what-the-house-edge-costs-per-1-000-wagered">What the House Edge Costs per 1,000 Wagered</a>. Charts of expected loss per 1,000 units wagered, built from the House Edge dataset.</li>
+      <li><a href="https://www.kaggle.com/code/makedatskrilla/what-each-blackjack-mistake-costs">What Each Blackjack Mistake Costs</a>. Charts of how much each common blackjack mistake costs and how close each call is.</li>
+      <li><a href="https://www.kaggle.com/code/makedatskrilla/how-big-a-bankroll-casino-variance-in-python">How Big a Bankroll? Casino Variance in Python</a>. Session variance and risk of ruin worked through in Python.</li>
+      <li><a href="https://www.kaggle.com/code/makedatskrilla/verify-a-provably-fair-dice-roll-in-python">Verify a Provably Fair Dice Roll in Python</a>. A short verifier that recomputes dice rolls from the seeds.</li>
+      <li><a href="https://www.kaggle.com/code/makedatskrilla/video-poker-9-6-vs-8-5-what-the-paytable-costs">Video Poker 9/6 vs 8/5: What the Paytable Costs</a>. Charts of what the weaker paytable costs, built from the video poker dataset.</li>
+</ul>
+
+<h2 id="newsletter">Short notes on Substack</h2>
+<p>A short note on one piece of casino math every few days, such as what a wrong hold costs in video poker or why side bets raise the price of blackjack. Read them at <a href="https://whyduel.substack.com/">whyduel.substack.com</a>.</p>
+
+<h2 id="about">About these projects</h2>
+<p>These are independent data projects. We also publish longer guides on <a href="https://whyduel.com/">whyduel.com</a>. The figures describe long run expected value under the stated rules. They say nothing about a single session.</p>
+
+<footer>
+<p>Data, code and page text are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a>. Please credit the project and link back when you reuse the tables. Source code is on <a href="https://github.com/makedatskrilla">GitHub</a>.</p>
+<p>Not affiliated with, endorsed by or operated by any casino. 18+. Gambling can be addictive, so play responsibly.</p>
+</footer>
+</main>
+</body>
+</html>
